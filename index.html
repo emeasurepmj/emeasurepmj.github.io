@@ -1,0 +1,264 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>eMeasure PMJ | Virtual Labs</title>
+
+<style>
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f3f6fa;
+    color: #243447;
+    line-height: 1.6;
+}
+
+header {
+    background: #0b2e50;
+    color: white;
+    padding: 28px 20px;
+}
+
+.header-content {
+    max-width: 1100px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.logo {
+    width: 55px;
+    height: 55px;
+    background: #f4c542;
+    color: #0b2e50;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.brand h1 {
+    font-size: 30px;
+    letter-spacing: 1px;
+}
+
+.brand p {
+    color: #d4e2ef;
+    font-size: 13px;
+    letter-spacing: 1.5px;
+}
+
+.hero {
+    max-width: 1100px;
+    margin: 45px auto 30px;
+    padding: 0 20px;
+    text-align: center;
+}
+
+.hero h2 {
+    color: #0b2e50;
+    font-size: 30px;
+    margin-bottom: 8px;
+}
+
+.hero p {
+    color: #687789;
+    font-size: 16px;
+}
+
+.section {
+    max-width: 1100px;
+    margin: 35px auto 65px;
+    padding: 0 20px;
+}
+
+.section-title {
+    color: #0b2e50;
+    font-size: 21px;
+    margin-bottom: 22px;
+    border-left: 5px solid #f4c542;
+    padding-left: 12px;
+}
+
+.lab-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.lab-card {
+    background: white;
+    border: 1px solid #e0e6ed;
+    border-radius: 14px;
+    padding: 26px 22px;
+    transition: 0.25s;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.04);
+}
+
+.lab-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(11,46,80,0.12);
+    border-color: #f4c542;
+}
+
+.lab-icon {
+    width: 58px;
+    height: 58px;
+    background: #eaf1f8;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 30px;
+    margin-bottom: 18px;
+}
+
+.lab-card h3 {
+    color: #0b2e50;
+    font-size: 18px;
+    margin-bottom: 8px;
+}
+
+.lab-card p {
+    color: #718096;
+    font-size: 14px;
+    min-height: 44px;
+    margin-bottom: 20px;
+}
+
+.lab-button {
+    display: inline-block;
+    background: #0b2e50;
+    color: white;
+    text-decoration: none;
+    padding: 10px 17px;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: bold;
+    transition: 0.2s;
+}
+
+.lab-button:hover {
+    background: #e5b52d;
+    color: #0b2e50;
+}
+
+footer {
+    background: #0b2e50;
+    color: #d4e2ef;
+    text-align: center;
+    padding: 22px 15px;
+    font-size: 13px;
+}
+
+@media (max-width: 800px) {
+    .lab-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 520px) {
+    .lab-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .brand h1 {
+        font-size: 25px;
+    }
+
+    .hero h2 {
+        font-size: 24px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="header-content">
+        <div class="logo">e</div>
+        <div class="brand">
+            <h1>eMeasure PMJ</h1>
+            <p>POLITEKNIK MERSING JOHOR</p>
+        </div>
+    </div>
+</header>
+
+<section class="hero">
+    <h2>Electrical Measurement Virtual Labs</h2>
+    <p>Explore. Measure. Learn.</p>
+</section>
+
+<section class="section">
+    <h2 class="section-title">Explore Our Virtual Labs</h2>
+
+    <div class="lab-grid">
+
+        <div class="lab-card">
+            <div class="lab-icon">🎨</div>
+            <h3>Resistor Colour Code</h3>
+            <p>Learn to identify and calculate 4-band resistor values.</p>
+            <a class="lab-button" href="resistor-colour-code/">
+                OPEN VIRTUAL LAB →
+            </a>
+        </div>
+
+        <div class="lab-card">
+            <div class="lab-icon">Ω</div>
+            <h3>Ohmmeter Measurement</h3>
+            <p>Practise measuring electrical resistance using an ohmmeter.</p>
+            <a class="lab-button" href="ohmmeter-measurement/">
+                OPEN VIRTUAL LAB →
+            </a>
+        </div>
+
+        <div class="lab-card">
+            <div class="lab-icon">A</div>
+            <h3>Ammeter Measurement</h3>
+            <p>Learn to read and measure electrical current using an ammeter.</p>
+            <a class="lab-button" href="ammeter-measurement/">
+                OPEN VIRTUAL LAB →
+            </a>
+        </div>
+
+        <div class="lab-card">
+            <div class="lab-icon">V</div>
+            <h3>Voltmeter Measurement</h3>
+            <p>Practise measuring voltage and reading voltmeter scales.</p>
+            <a class="lab-button" href="voltmeter-measurement/">
+                OPEN VIRTUAL LAB →
+            </a>
+        </div>
+
+        <div class="lab-card">
+            <div class="lab-icon">〰</div>
+            <h3>Oscilloscope</h3>
+            <p>Explore waveform display and basic oscilloscope measurements.</p>
+            <a class="lab-button" href="oscilloscope/">
+                OPEN VIRTUAL LAB →
+            </a>
+        </div>
+
+    </div>
+</section>
+
+<footer>
+    Department of Electrical Engineering<br>
+    Politeknik Mersing Johor
+    <br><br>
+    eMeasure PMJ © 2026
+</footer>
+
+</body>
+</html>
